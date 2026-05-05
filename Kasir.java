@@ -32,7 +32,7 @@ public class Kasir {
         System.out.println("\n=== DETAIL PRODUK ===");
         System.out.println("ID: " + produk.getIdProduk());
         System.out.println("Nama: " + produk.getNamaProduk());
-        System.out.println("Harga: Rp " + String.format("%,.0f", produk.getHarga()));
+        System.out.println("Harga: Rp " + String.format("%,.0f", produk.getHargaProduk()));
         System.out.println("Ketersediaan: " + (produk.isKetersediaanProduk() ? "Tersedia" : "Tidak Tersedia"));
     }
     
